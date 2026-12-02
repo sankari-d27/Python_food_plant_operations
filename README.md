@@ -5,8 +5,6 @@ A Python-based backend application developed to manage and monitor the daily ope
 
 Swagger API Documentation: https://python-food-plant-operations.onrender.com/docs
 
-OpenAPI JSON: https://python-food-plant-operations.onrender.com/openapi.json
-
 📌 Project Overview
 
 The Food Plant Operations Management System is designed to replace manual registers, spreadsheets and disconnected operational records with a centralized digital management application.
@@ -126,13 +124,9 @@ uvicorn app.main:app --reload
 
 After starting the application, open:
 
-Swagger UI:
+Swagger UI
 
-http://127.0.0.1:8000/docs
-
-OpenAPI JSON:
-
-http://127.0.0.1:8000/openapi.json
+OpenAPI JSON
 
 Swagger UI allows users to explore and test the available API endpoints.
 

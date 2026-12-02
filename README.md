@@ -3,8 +3,6 @@ Chennai Frozen Foods Pvt. Ltd.
 
 A Python-based backend application developed to manage and monitor the daily operations of a frozen food manufacturing plant.
 
-Live Application: https://python-food-plant-operations.onrender.com
-
 Swagger API Documentation: https://python-food-plant-operations.onrender.com/docs
 
 OpenAPI JSON: https://python-food-plant-operations.onrender.com/openapi.json
